@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "oluksx"
-version = "1.0.0"
+version = "1.0"
 description = "Linux disk-encryption configuration auditor — LUKS1/LUKS2 raw header & JSON metadata parsing, cryptsetup luksDump / crypttab / fstab / clevis / dmsetup parsers, cipher & KDF & keyslot analysis, TPM2/FIDO2 bindings, with CWE/ATT&CK, A–F grade and SARIF export"
 readme = "README.md"
 requires-python = ">=3.8"

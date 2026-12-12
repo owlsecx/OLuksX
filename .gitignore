@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# OLuksX runtime config / output (written under ~/OLuksX)
+/OLuksX/
+
+# compiled binary
+OLuksX
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store

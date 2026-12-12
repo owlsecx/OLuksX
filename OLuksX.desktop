@@ -1,0 +1,14 @@
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OLuksX
+GenericName=Linux Disk-Encryption Config Auditor
+Comment=Linux disk-encryption (LUKS / crypttab / TPM2 / FIDO2) configuration auditor — LUKS1/2 header & JSON parsing, cipher/KDF/keyslot analysis, clevis bindings; CWE/ATT&CK, A–F grade & SARIF
+Exec=OLuksX
+Icon=/usr/share/icons/Owl.png
+Terminal=true
+Categories=OCipher;
+Keywords=OLuksX;owlsec;security;luks;cryptsetup;crypttab;dm-crypt;tpm2;fido2;clevis;encryption;audit;
+StartupNotify=true

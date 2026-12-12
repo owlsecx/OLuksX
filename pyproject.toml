@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oluksx"
+version = "1.0.0"
+description = "Linux disk-encryption configuration auditor — LUKS1/LUKS2 raw header & JSON metadata parsing, cryptsetup luksDump / crypttab / fstab / clevis / dmsetup parsers, cipher & KDF & keyslot analysis, TPM2/FIDO2 bindings, with CWE/ATT&CK, A–F grade and SARIF export"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "GPL-3.0" }
+authors = [{ name = "khaled.s.haddad" }]
+keywords = ["luks", "cryptsetup", "dm-crypt", "crypttab", "tpm2", "fido2", "clevis", "disk-encryption", "audit", "owlsec"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security :: Cryptography",
+    "Topic :: System :: Systems Administration",
+]
+
+[project.urls]
+Homepage = "https://owlsec.org"
+
+[project.scripts]
+OLuksX = "oluksx.entry_point:main"
+
+[tool.setuptools]
+packages = ["oluksx"]

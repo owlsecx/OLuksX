@@ -10,11 +10,11 @@ LUKS1/LUKS2 header · luksDump · crypttab / fstab · clevis / TPM2 / FIDO2 · c
   <img src="https://img.shields.io/badge/Python-3.8%2B-0a0a0a?style=flat-square&labelColor=b30000" alt="Python 3.8+"/>
   <img src="https://img.shields.io/badge/Deps-stdlib%20only-0a0a0a?style=flat-square&labelColor=b30000" alt="Deps stdlib only"/>
   <img src="https://img.shields.io/badge/OwlSec-Toolkit-0a0a0a?style=flat-square&labelColor=b30000" alt="OwlSec Toolkit"/>
-  <img src="https://img.shields.io/badge/Version-1.0-0a0a0a?style=flat-square&labelColor=b30000" alt="Version 1.0"/>
+  <img src="https://img.shields.io/badge/Version-2.0.0-0a0a0a?style=flat-square&labelColor=b30000" alt="Version 2.0.0"/>
 </p>
 
 <p align="center">
-  <a href="https://github.com/owlsecx/OLuksX/releases/tag/v1.0"><b>⬇️ Download v1.0</b></a> ·
+  <a href="https://github.com/owlsecx/OLuksX/releases/tag/v2.0.0"><b>⬇️ Download v2.0.0</b></a> ·
   <a href="https://owlsec.org"><b>owlsec.org</b></a>
 </p>
 
@@ -82,7 +82,7 @@ really is, scored and reportable.
 ## 📥 Install / Download
 
 **Prebuilt Linux x86-64 binary** — download `OLuksX` from the
-[v1.0 release](https://github.com/owlsecx/OLuksX/releases/tag/v1.0):
+[v2.0.0 release](https://github.com/owlsecx/OLuksX/releases/tag/v2.0.0):
 
 ```bash
 chmod +x OLuksX
